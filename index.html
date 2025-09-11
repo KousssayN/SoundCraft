@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoundCraft</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="files/favicon.png" type="image/x-icon">
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul class="ul">
+          <a href="#Introduction">
+            <li>Introduction</li>
+          </a>
+          <a href="#CHAPTER1"><li>CHAPTER 1</li></a>
+          <a href="#CHAPTER2"><li>CHAPTER 2</li></a>
+          <a href="#CHAPTER3"><li>CHAPTER 3</li></a>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div id="Introduction">
+        <h1>Introduction</h1>
+        <article>
+          This project demonstrates audio processing techniques in MATLAB. The
+          system allows users to record or load audio, apply effects such as
+          pitch shift, Band-Pass, Changing voice, reverse playback and visualize
+          the audio's real-time spectrum. The project serves as both a learning
+          exercise in audio signal processing and a showcase of MATLAB's
+          visualization capabilities.
+        </article>
+      </div>
+      <div id="CHAPTER1">
+        <h1>THEORETICAL BACKGROUND</h1>
+        <p>
+          <span id="span1">Audio Processing :</span> Manipulation of audio
+          signals for analysis, transformation, and playback.
+        </p>
+        <p>
+          <span> 1) Pitch Shift </span> Changing the pitch of audio without
+          modifying playback speed.
+        </p>
+        <img src="files/pitch.png" alt="pitchshift_image" />
+        <p>
+          <span>2) Speed Change </span> This changes the speed of the audio
+          (slow it down or speed it up) while preserving the pitch.
+        </p>
+        <img src="files/timestrech.png" alt="timestrech_image" />
+        <p>
+          <span>3) Band-Pass filter </span> This keeps only frequencies within a
+          specific range (like filtering out noise or isolating certain
+          instruments in a song).
+        </p>
+        <img src="files/bandpass.png" alt="band Band-Passfilter_image" />
+        <p>
+          <span>4) Robotic sound </span> This gives the audio a robotic sound by
+          modulating it with a square wave.
+        </p>
+        <img src="files/robotvoice.png" alt="robotvoice_image" />
+        <p>
+          <span>5) Reverse audio </span> This plays the audio backward, like
+          rewinding a tape.
+        </p>
+        <img src="files/reverse.png" alt="revesreaudio_image" />
+        <p>
+          <span>6) Visualization (FFT) </span> Representing frequencies in
+          real-time during playback for analysis.
+        </p>
+        <img src="files/visualizer.png" alt="visualizer_image" />
+      </div>
+      <div id="CHAPTER2">
+        <h1>RESULTS</h1>
+        <h2>The implemented system allows for the following features:</h2>
+        <p>
+          <span>Audio Recording :</span> The user can press 'Start' and stop
+          recording manually.
+        </p>
+        <p>
+          <span>Applied Effects :</span> Pitch shifting, Speed changing,
+          Band-Pass filtering, Robot voice, and Reverse audio effects.
+        </p>
+        <ul>
+          <li>Pitch shifting</li>
+          <span id="span2">Original audio</span>
+          <br />
+          <audio
+            src="files/twinkle-twinkle-little-star-background-childrenx27s-music-30-sec-178225.wav"
+            controls
+            type="audio/wav"
+          ></audio>
+          <br />
+          <span id="span2">Modified audio</span>
+          <br />
+          High pitch sound
+          <br />
+          <audio src="files/twinkletwinklemodified.wav" controls></audio>
+          <br />
+          Low pitch sound
+          <br />
+          <audio src="files/twinkeltwinkelmodified2.wav" controls></audio>
+
+          <li>Speed change</li>
+          <span id="span2">Original audio</span>
+          <br />
+          <audio
+            src="files/call_me_maybe.wav"
+            controls
+            type="audio/wav"
+          ></audio>
+          <br />
+          <span id="span2">Modified audio</span>
+          <br />
+          Audio slowed down
+          <br /><audio
+            src="files/call_me_maybe_slowed_down.wav"
+            controls
+          ></audio>
+          <br />
+          Audio speed up
+          <br />
+          <audio src="files/call_me_maybe_speed_up.wav" controls></audio>
+
+          <li>Band-Pass filter</li>
+          <span id="span2">Original audio</span>
+          <br />
+          <audio
+            src="files/242051__zimbot__whitecombined.wav"
+            controls
+            type="audio/wav"
+          ></audio>
+          <br />
+          <span id="span2">Modified audio</span>
+          <br />
+          Frequencie between 400 and 2000 Hz
+          <br /><audio src="files/400_2000hz.wav" controls></audio>
+          <br />
+          Frequencie between 6000 and 9000 Hz
+          <br />
+          <audio src="files/6000_9000hz.wav" controls></audio>
+
+          <li>Robot voice</li>
+          <span id="span2">Original audio</span>
+          <br />
+          <audio src="files/normalvoice.wav" controls type="audio/wav"></audio>
+          <br />
+          <span id="span2">Modified audio</span>
+          <br />
+          <audio src="files/robotvoice.wav" controls></audio>
+          <li>Reverse audio</li>
+          <span id="span2">Original audio</span>
+          <br />
+          <audio
+            src="files/515083__tictac9__fake-beethoven-tictac9.wav"
+            controls
+            type="audio/wav"
+          ></audio>
+          <br />
+          <span id="span2">Modified audio</span>
+          <br />
+          <audio src="files/beethoven-tictac9.wav" controls></audio>
+        </ul>
+      </div>
+      <div id="CHAPTER3">
+        <h1>CONCLUSION</h1>
+        <article>
+          This project successfully demonstrated the implementation of <span id="span1">audio</span>
+          processing techniques using MATLAB. By combining various audio effects
+          such as pitch shifting, speed change, robotic voice,etc , the project highlights the versatility of <span></span>digital signal
+          processing in real-world applications.  Through this work, we
+          explored key concepts of <span id="span1">audio manipulation</span>, including <span id="span1">frequency
+          filtering</span>, <span id="span1">time-domain transformations</span>, and <span id="span1">signal modulation</span>. The
+          ability to <span id="span1">record</span> or <span id="span1">load</span> audio and apply effects interactively makes
+          this project both educational and practical, with applications in
+          music production, sound design, and <span id="span1">multimedia development</span>. Overall,
+          it serves as a practical example of combining theoretical knowledge
+          with hands-on implementation in the field of audio processing.
+        </article>
+        <h3>Thank You</h3>
+      </div>
+    </main>
+    <footer>
+        This project is made by koussaynefzi12@gmail.com 
+    </footer>
+  </body>
+</html>
